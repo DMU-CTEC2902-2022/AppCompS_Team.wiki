@@ -1,0 +1,228 @@
+| Module name: | Advanced Programming|
+| --- | --- |
+| Module code: | CTEC2902 |
+| Title of the Assignment:  | Assignment 2 – Group MVC Project |
+
+
+
+# **Requirements**: <br>
+1. Present design documentation to correspond with a system..
+2. Identify and program classes from a design of medium complexity.
+3. Manage the development of a system with other team members
+4.  Write syntactically correct programs using the constructs of the programming 
+language.
+5. Address issues of quality, maintainability, correctness, and robustness in the 
+software development process.
+6. Using modern frameworks and APIs to develop software.<br>
+
+# **Task**: <br>
+1. You are required to build an MVC project in groups of 3. You will create a web-based 
+system (using lab works as a guide); project brief given below. All group members are 
+required to interact via their GitHub Repositories, and they must push commits to their 
+areas. This will be presented at the end.
+2. For this assessment, you will build an MVC project in groups of 3, with allocated roles. Using the 
+lab work, you will create a web-based system using the project brief below. All group members 
+are required to interact with their GitHub Repositories.
+The Project Brief is written in a vague way which customers use when they first approach 
+developers. The first thing is to retrieve the requirements from the brief and add them to your 
+team’s repository, which will be created once the groups are finalised.
+
+# **Marking and Submission Deadlines**: <br>
+## _This coursework constitutes **30%** to the overall module mark_.
+
+| Module leader/tutor name: | Dr. Usama Mannai |
+| --- | --- |
+| Date Set: |  Friday 28th January 2022 (Week 17) |
+| Date & Time Due: | Individual Presentation – Week 25 Lab Session (w/c: 21/03/22) |
+| Date & Time Due: | Final Project Submission – Friday 15th April 2022 (Week 30), 16:00 (4pm) | <br>
+
+
+## _Your marked coursework and feedback will be available to you on: **06/05/2022**_
+
+
+
+| Module leader/tutor name: | Dr. Usama Mannai |
+| --- | --- |
+| Contact details: | Usama.mannai@dmu.ac.uk |
+
+
+# **The Roles:**
+There are two roles you can take for the project. You will be marked individually on your 
+submissions (i.e. the code/documentation you push into your group’s GitHub repository).
+## • Systems Analyst / Coordinator role
+This role is a mixture of Information Systems Analyst and Project Manager. They will be 
+responsible both for analysing, modelling, designing the system and assign new issues to a 
+developer. They will be in charge of keeping the project information in GitHub neat and tidy. 
+Documentation such as requirements, design (i.e. UI diagram, use case diagram, UML 
+diagram etc.) and test plan will need to match the system. These are required by the 
+developers who need to keep their work in line with each planned content presented in the 
+documentation. While this role won’t require much code to be written, the code by the 
+developer is expected to be analysed and understood by those taking up the role (i.e. 
+Systems analyst/coordinator). The systems analyst/coordinator will need to link 
+development to the plan and other documentation.
+## • Developer role
+Developers should take ownership of resolving one or more issues (requirements or ideas 
+which can be considered as tasks to be done) for the project, in order to make their 
+contribution to the project clear. Developers should also help their fellow developers improve 
+some of their code by pushing some modifications back into the repository; the developer 
+can assign issues from incomplete tasks to fellow developers. Their code should interface 
+elegantly with the parts of the system owned by other developers. Their classes should 
+follow designs (created by Systems Analyst / Coordinators) and adhere to OO principles 
+(e.g. encapsulation, inheritance and perhaps polymorphism). Their code should be clean 
+and easy to maintain, robust, handle errors properly and be easy to deploy. Various tests 
+should be carried out on all written methods or functions in the code
+
+
+# **Key Dates**:
+1. ## **GitHub Group Repository Setup** - Week 19 Lab Sessions
+During this week, we will finalise the groups on GitHub. You all will be grouped (3) in a 
+certain repository created. Access will be provided to each member of the repository group 
+by your tutor.
+
+2. ## **Individual Presentation (30%)** - Week 25 Lab Sessions
+Each member of the team will have to present their Wiki Page in their team’s repository on 
+GitHub. Individual member’s page should explain what their role is in the team and which bit 
+of the system they are responsible for. Also, each team member will have to prove that they 
+can push code/content to their repository (even if it’s just a small project). From the pushed 
+content to the repository, the system analysts/coordinators should also describe the initial 
+documentation for the proposed system and the developers should demonstrate the 
+prototype system to reveal the rough view (Based on initial documentation) of the main page 
+for the system. Please take note that this will not be a PowerPoint Presentation or similar. 
+This will give you an opportunity to present your group’s GitHub, as well as your own.
+
+3. ## **Final Submission (70%)** - Friday 15th April 2022, 16:00 (4pm) (Week 30)
+This is the final date and time for any work you submit (by pushing commits into GitHub) to 
+be counted. GitHub is a public repository, so you can’t be stopped from submitting commits 
+after that point. But anything after that date/time won’t be marked. The System 
+analysts/coordinators should have the final version of all documentation uploaded to the 
+repository. The developers should have the final version of the code committed and pushed 
+to the repository.
+Each member of the team will have to update and present their Wiki Page in their team’s 
+repository on GitHub.
+Also note – we’ll take a look at everything pushed after that date, to see if you’ve been 
+pushing last-minute fixes to your repositories which could affect your marks for management
+(see mark scheme)
+
+
+
+# **Project brief**
+Information and Technology College 
+As your client, I would like a website/web application to be built for my college, The Information and 
+Technology College. This website should display information about the college and all the courses 
+available, and allow users to select one of those courses. When the user selects a course, the 
+website should display the information about the course and the modules contained within the 
+course. From here a user should be able to click on a link that takes them to another page that 
+displays details about each module (Module code, Module title, Module description and Module 
+contents), and staff member associated with the module. Also, I would like to allow the user to 
+register on one of the available courses by inserting their details. Finally, I’d like to be able to place 
+multiple adverts on each page.
+
+
+
+# **Examples:**
+
+[Computing and IT (buckscollegegroup.ac.uk)](https://www.buckscollegegroup.ac.uk/computing-and-it) <br>
+[Courses (cwa.ac.uk)](https://cwa.ac.uk/courses) <br>
+[Computing and Digital Courses - Leicester College](https://leicestercollege.ac.uk/courses/subjects/computing/) <br>
+[Courses A-Z | Nottingham College](https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas)
+
+
+
+Course 1: Computer Science
+
+| Module Code: | Module Title |
+| --- | --- |
+| COS1903  | Scala Programming |
+| COS1920  | Database Management |
+| COS2905  | Object Oriented Programming (Java) |
+| COS2910  | Database Management |
+| COS3911  | Mobile Application |
+| IMAT3611 | Computer Ethics and Privacy |
+| COS3451  | Development Project |
+ 
+
+ Course 2: Software Engineering
+
+| Module Code: | Module Title |
+| --- | --- |
+| SE3906   | Interaction Design |
+| SE3410   | Web Application Penetration Testing |
+| SE3406   | Fuzzy Logic & Knowledge Based Systems |
+| SE3613   | Data Mining |
+| SE3614   | Big Data & Business Models |
+| IMAT3611 | Computer Ethics and Privacy |
+| SE3451   | Development Project |
+
+
+
+
+Course 3: Cyber Security
+
+| Module Code: | Module Title |
+| --- | --- |
+| SE3901 | C Programming  |
+| SE3902 | Computer Law and Cyber Security Management |
+| SE3903 | Linux Security |
+| SE3904 | Cyber Threat Intelligence and Incident Response |
+| SE3905 | Malware Analysis |
+| IMAT3611 | Computer Ethics and Privacy |
+| SE3451 | Development Project |
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<h2>Mark Scheme for Developer Role (70%)</h2>
+
+<table style="width:100%">
+  <tr>
+    <th> Clear Fail </th>
+    <th>Marginal Fail </th>
+    <th> Bare Pass</th>
+    <th> Clear Pass</th>
+    <th> Very Good</th>
+    <th> Excellent </th>
+    <th> Outstanding</th>
+
+  
+  </tr>
+  <tr>
+    <th> 0% - 2% </th>
+    <th> 3% </th>
+    <th> 4% </th>
+    <th> 5% </th>
+    <th> 6% </th>
+    <th> 7% </th>
+    <th> 10% </th>
+
+  
+  </tr>
+  <tr>
+    <td>Barely pushed any code to the project repository.
+</td>
+    <td>Pushed small code changes to various parts of the repository, not linked to specific issues.
+</td>
+    <td>Germany</td>
+<td>Germany</td>
+<td>Germany</td>
+<td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table>
+
+<p>To undestand the example better, we have added borders to the table.</p>
+
+</body>
+</html>
+
+
+When completed you are required to submit your coursework to:
+1. Group GitHub Repository
