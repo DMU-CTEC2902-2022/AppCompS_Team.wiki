@@ -231,6 +231,7 @@ Course 3: Cyber Security
     <th>11% </th>
     <th>12% - 15% </th>
 </tr>
+<tr>
     <td> The code is not 
 broken down into 
 meaningful, 
@@ -259,7 +260,51 @@ and polymorphism. </td>
     <td> Code dependencies are managed using interfaces. Controllers 
 are loosely coupled to their dependencies using Dependency 
 Injection</td>
+</tr>
+
+
+
 <tr>
+<td> Most of the code 
+they submitted 
+breaks the build. 
+No comments 
+provided.</td>
+<td> Some of the code that 
+they submitted breaks 
+the build. Few 
+comments provided but 
+they are clear.</td>
+<td>Their code builds, but 
+looks messy. 
+Variables are badly 
+named. It is hard to 
+work out what the 
+code does.
+ </td>
+<td> It is possible to read 
+the code, but methods 
+are long and they can 
+be confusing / hard to 
+follow</td>
+<td>Variables are well 
+named. Methods are 
+refactored into more 
+logical parts so that 
+the flow of the code 
+can be easily tracked.
+ </td>
+<td>It is clear what classes do, and there 
+is a well-established, logical flow to 
+the code, though comments are 
+required to fully understand the 
+code. </td>
+<td> It is consistently easy 
+to work out what their 
+code does, without
+having to read 
+comments.</td>
+</tr>
 
 
 </table>
