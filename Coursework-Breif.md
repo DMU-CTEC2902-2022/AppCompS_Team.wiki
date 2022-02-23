@@ -206,16 +206,39 @@ Course 3: Cyber Security
 </td>
     <td>Pushed small code changes to various parts of the repository, not linked to specific issues.
 </td>
-    <td>Germany</td>
-<td>Germany</td>
-<td>Germany</td>
-<td>Germany</td>
+    <td>Pushed some code to one part, but barely resolved the related issue. </td>
+<td>Has resolved only one issue in the repository. </td>
+<td>Has taken one issue, analysed it, derived further issues from it and resolved them all</td>
+<td>Has broken one issue down and also designed new functions related to the initial issue.
+</td>
+<td>Has developed an entirely new sub-system inspired by the original issue.
+</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>No evidence that they have worked on anyone else’s code but their own.</td>
+    <td>Made one or two minor changes to another team member’s code, but not improved it.</td>
+    <td>Made one significant improvement to another team member’s code</td>
+    <td>Made several improvements to other code, and documented the changes in the issues list</td>
+    <td>Have worked closely with another team member to add tests to both sets of code and make the code robust.</td>
+    <td>Have worked closely with at least one other team member and developed classes with an understandable interface to the rest of the system. In other words, the developer’s Model code makes logical sense, their Controller code is well integrated with the rest of the application, and their Views fit into the overall site design.</td>
   </tr>
+
+<tr>
+    <th>0% - 3% </th>
+    <th>4.5% </th>
+    <th>6% </th>
+    <th>7.5% </th>
+    <th>11% </th>
+    <th>12% - 15% </th>
+</tr>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+<tr>
+
+
 </table>
 
 <p>To undestand the example better, we have added borders to the table.</p>
