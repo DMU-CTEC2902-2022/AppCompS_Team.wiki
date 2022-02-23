@@ -231,11 +231,34 @@ Course 3: Cyber Security
     <th>11% </th>
     <th>12% - 15% </th>
 </tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td> The code is not 
+broken down into 
+meaningful, 
+sensible classes</td>
+    <td> There are some classes, 
+with names that make 
+some sense, but it is not 
+clear what those classes 
+are supposed to do</td>
+    <td>The code is organised 
+into classes with 
+meaningful properties </td>
+    <td>The code is organised 
+into classes with 
+properly encapsulated 
+properties, meaningful 
+methods, and sensible 
+method parameters </td>
+    <td> The code is organised 
+into classes that make 
+proper use of the 
+basic OO structures 
+such as collection 
+classes, inheritance 
+and polymorphism. </td>
+    <td> Code dependencies are managed using interfaces. Controllers 
+are loosely coupled to their dependencies using Dependency 
+Injection</td>
 <tr>
 
 
