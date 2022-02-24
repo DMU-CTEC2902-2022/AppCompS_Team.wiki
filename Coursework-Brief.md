@@ -344,7 +344,7 @@ Course 3: Cyber Security
 <td colspan="2">The issue list was updated throughout. Issues that arose during the project (e.g. bugs, new ideas etc) are documented and can be mapped onto changes in the code. </td>
 </tr>
 
-<tr
+<tr>
 <td>Quality of documentation(15%)</td>
 <td>No documentation about the system was produced by the team. </td>
 <td> Minimal documentation was produced by the team but it doesn’t match what the system actually does.</td>
@@ -355,6 +355,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th> 0% - 2%</th>
 <th> 3%</th>
 <th> 5%</th>
@@ -377,6 +378,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th>0% - 3% </th>
 <th> 4.5%</th>
 <th> 6%</th>
@@ -398,6 +400,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th>0% - 3% </th>
 <th>4%  </th>
 <th> 5% </th>
@@ -417,6 +420,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th>Clear Fail </th>
 <th>Marginal Fail  </th>
 <th> Bare Pass</th>
@@ -427,6 +431,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th>0% - 6% </th>
 <th> 8%</th>
 <th> 10%</th>
