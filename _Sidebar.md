@@ -1,10 +1,12 @@
 # **Wiki**
 * [Task](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#task-)
 * [Schemes](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#schemes)
+* [Team Roles](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki#team)
 * [Project Brief](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#project-brief)
 * [FAQ-General](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/FAQ-:-General)
-* [Team Members](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki#team)
 * [Marking and Submissions](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#marking-and-submission-deadlines-)
 * [Coursework Requirements](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#requirements-)
-
-
+# **Individual Wiki**
+1. [Wiki by Syed](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Syed) <br>
+2. [Wiki by Talha](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Talha) <br>
+3. [Wiki by Hassan](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassan) <br>
