@@ -128,7 +128,7 @@ multiple adverts on each page.
 
 
 
-Course 1: Computer Science
+ • Course 1: Computer Science
 
 | Module Code: | Module Title |
 | --- | --- |
@@ -141,7 +141,7 @@ Course 1: Computer Science
 | COS3451  | Development Project |
  
 
- Course 2: Software Engineering
+ • Course 2: Software Engineering
 
 | Module Code: | Module Title |
 | --- | --- |
@@ -156,7 +156,7 @@ Course 1: Computer Science
 
 
 
-Course 3: Cyber Security
+ • Course 3: Cyber Security
 
 | Module Code: | Module Title |
 | --- | --- |
