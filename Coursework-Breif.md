@@ -220,7 +220,7 @@ Course 3: Cyber Security
     <td>Made one significant improvement to another team member’s code</td>
     <td>Made several improvements to other code, and documented the changes in the issues list</td>
     <td>Have worked closely with another team member to add tests to both sets of code and make the code robust.</td>
-    <td>Have worked closely with at least one other team member and developed classes with an understandable interface to the rest of the system. In other words, the developer’s Model code makes logical sense, their Controller code is well integrated with the rest of the application, and their Views fit into the overall site design.</td>
+    <td colspan="2">Have worked closely with at least one other team member and developed classes with an understandable interface to the rest of the system. In other words, the developer’s Model code makes logical sense, their Controller code is well integrated with the rest of the application, and their Views fit into the overall site design.</td>
   </tr>
 
 <tr>
@@ -229,83 +229,28 @@ Course 3: Cyber Security
     <th>6% </th>
     <th>7.5% </th>
     <th>11% </th>
-    <th>12% - 15% </th>
+    <th colspan="2">12% - 15% </th>
 </tr>
 <tr>
-    <td> The code is not 
-broken down into 
-meaningful, 
-sensible classes</td>
-    <td> There are some classes, 
-with names that make 
-some sense, but it is not 
-clear what those classes 
-are supposed to do</td>
-    <td>The code is organised 
-into classes with 
-meaningful properties </td>
-    <td>The code is organised 
-into classes with 
-properly encapsulated 
-properties, meaningful 
-methods, and sensible 
-method parameters </td>
-    <td> The code is organised 
-into classes that make 
-proper use of the 
-basic OO structures 
-such as collection 
-classes, inheritance 
-and polymorphism. </td>
-    <td> Code dependencies are managed using interfaces. Controllers 
-are loosely coupled to their dependencies using Dependency 
-Injection</td>
+    <td> The code is not broken down into meaningful, sensible classes</td>
+    <td> There are some classes, with names that make some sense, but it is not clear what those classes are supposed to do</td>
+    <td>The code is organised into classes with meaningful properties </td>
+    <td>The code is organised into classes with properly encapsulated properties, meaningful methods, and sensible method parameters </td>
+    <td> The code is organised into classes that make proper use of the basic OO structures such as collection classes, inheritance and polymorphism. </td>
+    <td colspan="2"> Code dependencies are managed using interfaces. Controllers are loosely coupled to their dependencies using Dependency Injection</td>
 </tr>
 
 
 
 <tr>
-<td> Most of the code 
-they submitted 
-breaks the build. 
-No comments 
-provided.</td>
-<td> Some of the code that 
-they submitted breaks 
-the build. Few 
-comments provided but 
-they are clear.</td>
-<td>Their code builds, but 
-looks messy. 
-Variables are badly 
-named. It is hard to 
-work out what the 
-code does.
- </td>
-<td> It is possible to read 
-the code, but methods 
-are long and they can 
-be confusing / hard to 
-follow</td>
-<td>Variables are well 
-named. Methods are 
-refactored into more 
-logical parts so that 
-the flow of the code 
-can be easily tracked.
- </td>
-<td>It is clear what classes do, and there 
-is a well-established, logical flow to 
-the code, though comments are 
-required to fully understand the 
-code. </td>
-<td> It is consistently easy 
-to work out what their 
-code does, without
-having to read 
-comments.</td>
+<td> Most of the code they submitted breaks the build. No comments provided.</td>
+<td> Some of the code that they submitted breaks the build. Few comments provided but they are clear.</td>
+<td>Their code builds, but looks messy. Variables are badly named. It is hard to work out what the code does. </td>
+<td> It is possible to read the code, but methods are long and they can be confusing / hard to follow</td>
+<td>Variables are well named. Methods are refactored into more logical parts so that the flow of the code can be easily tracked. </td>
+<td>It is clear what classes do, and there is a well-established, logical flow to the code, though comments are required to fully understand the code. </td>
+<td> It is consistently easy to work out what their code does, without having to read comments.</td>
 </tr>
-
 
 <tr>
 <th>0% - 3% </th>
@@ -313,41 +258,18 @@ comments.</td>
 <th>6% </th>
 <th> 7.5%</th>
 <th> 11%</th>
-<th> 12% - 15%</th>
+<th colspan="2"> 12% - 15%</th>
 </tr>
 
 
 <tr>
-<td>Several parts of 
-the code they 
-wrote throws an 
-error when the 
-app runs </td>
-<td>One or two pieces of 
-their code cause errors  </td>
-<td> They’ve created code 
-that doesn’t cause any 
-errors under most 
-circumstances, but 
-there’s nothing to 
-handle errors if they 
-did occur</td>
-<td>The code runs 
-properly, and the most 
-common kinds of 
-errors are anticipated 
-and handled. </td>
-<td>The code handles the 
-most commonly-anticipated errors and 
-logs them.
-Key variables are 
-applied to the system 
-configuration. </td>
-<td> There is proper defensive coding in the interfaces between 
-classes, as well as error handling and logging. The issue they 
-own handles all exceptions gracefully.</td>
+<td>Several parts of the code they wrote throws an error when the app runs </td>
+<td>One or two pieces of their code cause errors  </td>
+<td> They’ve created code that doesn’t cause any errors under most circumstances, but there’s nothing to handle errors if they did occur</td>
+<td>The code runs properly, and the most common kinds of errors are anticipated and handled. </td>
+<td>The code handles the most commonly-anticipated errors and logs them. Key variables are applied to the system configuration. </td>
+<td colspan="2"> There is proper defensive coding in the interfaces between classes, as well as error handling and logging. The issue they own handles all exceptions gracefully.</td>
 </tr>
-
 
 <tr>
 <th> 0% - 2%</th>
@@ -355,38 +277,18 @@ own handles all exceptions gracefully.</td>
 <th> 4%</th>
 <th> 5%</th>
 <th> 6%</th>
-<th> 10%</th>
+<th colspan="2"> 10%</th>
 </tr>
 
 
 <tr>
-<td> There are no tests 
-for the developer’s 
-code</td>
-<td> There are a few tests 
-but coverage is poor.</td>
-<td> The main functions of 
-the code have tests 
-but there are still alot
-of functions that don’t 
-have their test.</td>
-<td> All the code that is not 
-dependent upon 
-databases etc have 
-coverage along its 
-“happy paths”.
-</td>
-<td>There are tests for all 
-the code, including 
-alternate and 
-exception flows. </td>
-<td>There are tests for everything, and those parts of the system 
-with data dependencies have had those dependencies broken 
-with mock objects.
- </td>
+<td> There are no tests for the developer’s code</td>
+<td> There are a few tests but coverage is poor.</td>
+<td> The main functions of the code have tests but there are still alot of functions that don’t have their test.</td>
+<td> All the code that is not dependent upon databases etc have coverage along its “happy paths”.</td>
+<td>There are tests for all the code, including alternate and exception flows. </td>
+<td colspan="2">There are tests for everything, and those parts of the system with data dependencies have had those dependencies broken with mock objects. </td>
 </tr>
-
-
 
 </table>
 
@@ -416,71 +318,21 @@ with mock objects.
 </tr>
 
 <tr>
-<td> The initial set of 
-issues wasn’t 
-updated at all 
-throughout the 
-project.</td>
-<td>The initial set of 
-issues wasn’t 
-updated at all 
-throughout the 
-project. </td>
-<td> The initial set of 
-issues wasn’t 
-updated at all 
-throughout the 
-project.</td>
-<td>The issue list matches 
-the state of the system 
-at the end of the project.
-Issues can generally be 
-tied back to the people 
-that dealt with them. </td>
-<td>The issue list was 
-generally maintained 
-throughout the life of 
-the project and shows 
-a reasonable amount 
-of activity from most of 
-the team members 
-throughout. </td>
-<td>The issue list was updated throughout. Issues that 
-arose during the project (e.g. bugs, new ideas etc) are 
-documented and can be mapped onto changes in the 
-code. </td>
+<td> The initial set of issues wasn’t updated at all throughout the project.</td>
+<td>The initial set of issues wasn’t updated at all throughout the project. </td>
+<td> The initial set of issues wasn’t updated at all throughout the project.</td>
+<td>The issue list matches the state of the system at the end of the project. Issues can generally be tied back to the people that dealt with them. </td>
+<td>The issue list was generally maintained throughout the life of the project and shows a reasonable amount of activity from most of the team members throughout. </td>
+<td colspan="2">The issue list was updated throughout. Issues that arose during the project (e.g. bugs, new ideas etc) are documented and can be mapped onto changes in the code. </td>
 </tr>
 
 <tr>
-<td>No documentation 
-about the system 
-was produced by the 
-team.
- </td>
-<td> Minimal documentation was 
-produced by the team but it 
-doesn’t match what the 
-system actually does.</td>
-<td> The core parts of the 
-code have been 
-documented in a way 
-that matches what the 
-system does.</td>
-<td>The code is 
-documented. There is 
-some high-level 
-documentation in the 
-Wiki.</td>
-<td>All the code is well 
-documented and how 
-to use the core 
-functions is described 
-in the Wiki.
- </td>
-<td>The code is thoroughly documented. The 
-documentation is up to date. The Wiki explains what 
-the system does. The issues can be tied to the 
-documentation in key places. </td>
+<td>No documentation about the system was produced by the team. </td>
+<td> Minimal documentation was produced by the team but it doesn’t match what the system actually does.</td>
+<td> The core parts of the code have been documented in a way that matches what the system does.</td>
+<td>The code is documented. There is some high-level documentation in the Wiki.</td>
+<td>All the code is well documented and how to use the core functions is described in the Wiki. </td>
+<td colspan="2">The code is thoroughly documented. The documentation is up to date. The Wiki explains what the system does. The issues can be tied to the documentation in key places. </td>
 </tr>
 
 <tr>
@@ -494,38 +346,14 @@ documentation in key places. </td>
 </tr>
 
 <tr>
-<td> There is no 
-documented vision 
-for the system</td>
-<td> An attempt has been made 
-to document the system 
-vision, but it is hard to 
-understand and it doesn’t 
-really match the system.
+<td> There is no documented vision for the system</td>
+<td> An attempt has been made to document the system vision, but it is hard to understand and it doesn’t really match the system.</td>
+<td> A vision for the system has been created that matches some of the system, but does not really provide context</td>
+<td>The vision for the system has been defined and documented in a way that is understandable, and which provides basic context for it. </td>
+<td>The vision for the system is short and clear. Some effort has been made to provide the core context of the system </td>
+<td colspan="2"> The vision for the system is clear, and there is some documentation of its context, inputs and outputs, and boundaries, though parts of this are missing.
 </td>
-<td> A vision for the system 
-has been created that 
-matches some of the 
-system, but does not 
-really provide context</td>
-<td>The vision for the 
-system has been 
-defined and 
-documented in a way 
-that is understandable, 
-and which provides 
-basic context for it.
- </td>
-<td>The vision for the 
-system is short and 
-clear. Some effort has 
-been made to provide 
-the core context of the 
-system </td>
-<td> The vision for the system is clear, and there is some 
-documentation of its context, inputs and outputs, and 
-boundaries, though parts of this are missing.
-</td>
+
 </tr>
 
 <tr>
@@ -539,43 +367,13 @@ boundaries, though parts of this are missing.
 </tr>
 
 <tr>
-<td>There are no models 
-at all for the system.
- </td>
-<td> One or two core classes 
-have been modelled, but 
-the models do not make 
-logical sense.</td>
-<td> One or two obvious 
-classes have been 
-modelled in a way that 
-has some logical 
-sense to it.
-</td>
-<td> All the basic classes for 
-the system’s business 
-logic have been 
-modelled in a way that 
-makes sense.</td>
-<td>Business logic 
-classes, their states 
-and interactions have 
-been modelled.
- </td>
-<td> All classes (including 
-those in the GUI), their 
-states at different points 
-in time, and the 
-interactions between 
-them have been 
-modelled.</td>
-<td> There is a concise system 
-vision that accurately 
-sums up the purpose of 
-the system. The system’s 
-context, boundaries and 
-information inputs / 
-outputs are documented</td>
+<td>There are no models at all for the system. </td>
+<td> One or two core classes have been modelled, but the models do not make logical sense.</td>
+<td> One or two obvious classes have been modelled in a way that has some logical sense to it.</td>
+<td> All the basic classes for the system’s business logic have been modelled in a way that makes sense.</td>
+<td>Business logic classes, their states and interactions have been modelled. </td>
+<td> All classes (including those in the GUI), their states at different points in time, and the interactions between them have been modelled.</td>
+<td colspan="2"> There is a concise system vision that accurately sums up the purpose of the system. The system’s context, boundaries and information inputs / outputs are documented</td>
 </tr>
 
 <tr>
@@ -584,37 +382,16 @@ outputs are documented</td>
 <th> 5% </th>
 <th> 6%</th>
 <th>9% </th>
-<th> 10% - 12%</th>
+<th colspan="2"> 10% - 12%</th>
 </tr>
 
 <tr>
-<td>There is no evidence 
-that the user’s path 
-through the system 
-has been thought 
-about. </td>
-<td> The bare minimum path 
-through the system for the 
-most obvious function has 
-been documented</td>
-<td> Most of the main 
-functions have a 
-planned path.
-</td>
-<td>The basic “happy path” 
-through the system for 
-each function has been 
-documented.
- </td>
-<td> All happy and 
-alternate flows have 
-been planned and 
-there are wireframe 
-interface designs for 
-some of the key 
-functions</td>
-<td>All flows (including the exception flows) have been 
-documented and wireframed </td>
+<td>There is no evidence that the user’s path through the system has been thought about. </td>
+<td> The bare minimum path through the system for the most obvious function has been documented</td>
+<td> Most of the main functions have a planned path.</td>
+<td>The basic “happy path” through the system for each function has been documented. </td>
+<td> All happy and alternate flows have been planned and there are wireframe interface designs for some of the key functions</td>
+<td colspan="2">All flows (including the exception flows) have been documented and wireframed </td>
 </tr>
 
 <tr>
@@ -633,47 +410,17 @@ documented and wireframed </td>
 <th> 10%</th>
 <th>15% </th>
 <th> 20%</th>
-<th> 21%-30%</th>
+<th colspan="2"> 21%-30%</th>
 </tr>
 
 <tr>
-<td> Did turn up for the 
-presentation
-</td>
-<td>Present but ill-prepared with no 
-GitHub account </td>
-<td> GitHub account is
-presented but no 
-other attempt has 
-been made in 
-pushing code 
-files or uploading 
-documents to the 
-wiki</td>
-<td>Some contribution, with 
-either a push to the 
-repository or a basic 
-wiki explaining the 
-project. No
-demonstration of 
-prototype. </td>
-<td>There was an 
-obvious structure to 
-the wikis explaining 
-the project’s
-objective with 
-explanation of 
-individual roles, 
-attempted to push 
-to the repository. </td>
-<td> It was obvious that the team had rehearsed it and 
-helped each other work out what to show. Fully 
-comprehensive Wiki page with project objects and 
-updates, individual wiki pages highlighting roles and 
-task. Multiple pushes individuals to populate group 
-repository with initial documentation and project files.
-Prototype was well presented. Some issues 
-(requirements) may also have been highlighted</td>
+<td> Did turn up for the presentation</td>
+<td>Present but ill-prepared with no GitHub account </td>
+<td> GitHub account is presented but no other attempt has been made in pushing code files or uploading documents to the wiki</td>
+<td>Some contribution, with either a push to the repository or a basic wiki explaining the project. No demonstration of prototype. </td>
+<td>There was an obvious structure to the wikis explaining the project’s objective with explanation of individual roles, attempted to push to the repository. </td>
+<td colspan="2"> It was obvious that the team had rehearsed it and helped each other work out what to show. Fully comprehensive Wiki page with project objects and 
+updates, individual wiki pages highlighting roles and task. Multiple pushes individuals to populate group repository with initial documentation and project files. Prototype was well presented. Some issues (requirements) may also have been highlighted</td>
 </tr>
 
 </table>
