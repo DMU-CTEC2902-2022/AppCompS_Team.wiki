@@ -179,17 +179,18 @@ Course 3: Cyber Security
 <h2>Mark Scheme for Developer Role (70%)</h2>
 
 <table style="width:100%">
-  <tr>
-    <th> Clear Fail </th>
-    <th>Marginal Fail </th>
-    <th> Bare Pass</th>
-    <th> Clear Pass</th>
-    <th> Very Good</th>
-    <th> Excellent </th>
-    <th> Outstanding</th>
 
-  
+  <tr>
+<th rowspan="2"></th>
+    <th> Clear Fail </th>
+    <th> Marginal Fail </th>
+    <th> Bare Pass </th>
+    <th> Clear Pass </th>
+    <th> Very Good </th>
+    <th> Excellent </th>
+    <th> Outstanding </th>
   </tr>
+
   <tr>
     <th> 0% - 2% </th>
     <th> 3% </th>
@@ -201,20 +202,19 @@ Course 3: Cyber Security
 
   
   </tr>
+
   <tr>
-    <td>Barely pushed any code to the project repository.
-</td>
-    <td>Pushed small code changes to various parts of the repository, not linked to specific issues.
-</td>
-    <td>Pushed some code to one part, but barely resolved the related issue. </td>
+<td>Ownership of (an) issue(s) (10%)</td>
+<td> Barely pushed any code to the project repository.</td>
+<td>Pushed small code changes to various parts of the repository, not linked to specific issues.</td>
+<td>Pushed some code to one part, but barely resolved the related issue. </td>
 <td>Has resolved only one issue in the repository. </td>
 <td>Has taken one issue, analysed it, derived further issues from it and resolved them all</td>
-<td>Has broken one issue down and also designed new functions related to the initial issue.
-</td>
-<td>Has developed an entirely new sub-system inspired by the original issue.
-</td>
+<td>Has broken one issue down and also designed new functions related to the initial issue.</td>
+<td>Has developed an entirely new sub-system inspired by the original issue.</td>
   </tr>
   <tr>
+<td rowspan="1">Team working and code integration (10%)</td>
     <td>No evidence that they have worked on anyone else’s code but their own.</td>
     <td>Made one or two minor changes to another team member’s code, but not improved it.</td>
     <td>Made one significant improvement to another team member’s code</td>
@@ -224,6 +224,7 @@ Course 3: Cyber Security
   </tr>
 
 <tr>
+<td></td>
     <th>0% - 3% </th>
     <th>4.5% </th>
     <th>6% </th>
@@ -232,6 +233,7 @@ Course 3: Cyber Security
     <th colspan="2">12% - 15% </th>
 </tr>
 <tr>
+<td>Understanding of OO principles(15%)</td>
     <td> The code is not broken down into meaningful, sensible classes</td>
     <td> There are some classes, with names that make some sense, but it is not clear what those classes are supposed to do</td>
     <td>The code is organised into classes with meaningful properties </td>
@@ -240,9 +242,19 @@ Course 3: Cyber Security
     <td colspan="2"> Code dependencies are managed using interfaces. Controllers are loosely coupled to their dependencies using Dependency Injection</td>
 </tr>
 
-
+<tr>
+<th></th>
+<th> 0% - 2%</th>
+<th> 3%</th>
+<th> 4%</th>
+<th> 5%</th>
+<th> 6%</th>
+<th> 7%</th>
+<th> 10%</th>
+</tr>
 
 <tr>
+<td>Code cleanliness / maintainability(10%)</td>
 <td> Most of the code they submitted breaks the build. No comments provided.</td>
 <td> Some of the code that they submitted breaks the build. Few comments provided but they are clear.</td>
 <td>Their code builds, but looks messy. Variables are badly named. It is hard to work out what the code does. </td>
@@ -253,6 +265,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th>0% - 3% </th>
 <th> 4.5%</th>
 <th>6% </th>
@@ -263,6 +276,7 @@ Course 3: Cyber Security
 
 
 <tr>
+<td>Code robustness(15%)</td>
 <td>Several parts of the code they wrote throws an error when the app runs </td>
 <td>One or two pieces of their code cause errors  </td>
 <td> They’ve created code that doesn’t cause any errors under most circumstances, but there’s nothing to handle errors if they did occur</td>
@@ -272,6 +286,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<th></th>
 <th> 0% - 2%</th>
 <th> 3%</th>
 <th> 4%</th>
@@ -282,6 +297,7 @@ Course 3: Cyber Security
 
 
 <tr>
+<td>Code testing(10%)</td>
 <td> There are no tests for the developer’s code</td>
 <td> There are a few tests but coverage is poor.</td>
 <td> The main functions of the code have tests but there are still alot of functions that don’t have their test.</td>
