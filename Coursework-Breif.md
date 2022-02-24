@@ -307,6 +307,86 @@ comments.</td>
 </tr>
 
 
+<tr>
+<th>0% - 3% </th>
+<th> 4.5%</th>
+<th>6% </th>
+<th> 7.5%</th>
+<th> 11%</th>
+<th> 12% - 15%</th>
+</tr>
+
+
+<tr>
+<td>Several parts of 
+the code they 
+wrote throws an 
+error when the 
+app runs </td>
+<td>One or two pieces of 
+their code cause errors  </td>
+<td> They’ve created code 
+that doesn’t cause any 
+errors under most 
+circumstances, but 
+there’s nothing to 
+handle errors if they 
+did occur</td>
+<td>The code runs 
+properly, and the most 
+common kinds of 
+errors are anticipated 
+and handled. </td>
+<td>The code handles the 
+most commonly-anticipated errors and 
+logs them.
+Key variables are 
+applied to the system 
+configuration. </td>
+<td> There is proper defensive coding in the interfaces between 
+classes, as well as error handling and logging. The issue they 
+own handles all exceptions gracefully.</td>
+</tr>
+
+
+<tr>
+<th> 0% - 2%</th>
+<th> 3%</th>
+<th> 4%</th>
+<th> 5%</th>
+<th> 6%</th>
+<th> 10%</th>
+</tr>
+
+
+<tr>
+<td> There are no tests 
+for the developer’s 
+code</td>
+<td> There are a few tests 
+but coverage is poor.</td>
+<td> The main functions of 
+the code have tests 
+but there are still alot
+of functions that don’t 
+have their test.</td>
+<td> All the code that is not 
+dependent upon 
+databases etc have 
+coverage along its 
+“happy paths”.
+</td>
+<td>There are tests for all 
+the code, including 
+alternate and 
+exception flows. </td>
+<td>There are tests for everything, and those parts of the system 
+with data dependencies have had those dependencies broken 
+with mock objects.
+ </td>
+</tr>
+
+
 </table>
 
 <p>To undestand the example better, we have added borders to the table.</p>
