@@ -314,6 +314,7 @@ Course 3: Cyber Security
 
 <table style="width:100%">
   <tr>
+<th rowspan="2"></th>
     <th> Clear Fail </th>
     <th>Marginal Fail </th>
     <th> Bare Pass</th>
@@ -334,6 +335,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<td>Management of issues(15%)</td>
 <td> The initial set of issues wasn’t updated at all throughout the project.</td>
 <td>The initial set of issues wasn’t updated at all throughout the project. </td>
 <td> The initial set of issues wasn’t updated at all throughout the project.</td>
@@ -342,7 +344,8 @@ Course 3: Cyber Security
 <td colspan="2">The issue list was updated throughout. Issues that arose during the project (e.g. bugs, new ideas etc) are documented and can be mapped onto changes in the code. </td>
 </tr>
 
-<tr>
+<tr
+<td>Quality of documentation(15%)</td>
 <td>No documentation about the system was produced by the team. </td>
 <td> Minimal documentation was produced by the team but it doesn’t match what the system actually does.</td>
 <td> The core parts of the code have been documented in a way that matches what the system does.</td>
@@ -362,6 +365,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<td> System vision and context(13%) </td>
 <td> There is no documented vision for the system</td>
 <td> An attempt has been made to document the system vision, but it is hard to understand and it doesn’t really match the system.</td>
 <td> A vision for the system has been created that matches some of the system, but does not really provide context</td>
@@ -383,6 +387,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<td> System modelling(15%)</td>
 <td>There are no models at all for the system. </td>
 <td> One or two core classes have been modelled, but the models do not make logical sense.</td>
 <td> One or two obvious classes have been modelled in a way that has some logical sense to it.</td>
@@ -402,6 +407,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<td> System user journey(12%)</td>
 <td>There is no evidence that the user’s path through the system has been thought about. </td>
 <td> The bare minimum path through the system for the most obvious function has been documented</td>
 <td> Most of the main functions have a planned path.</td>
@@ -430,6 +436,7 @@ Course 3: Cyber Security
 </tr>
 
 <tr>
+<td>Individual Presentation(30%)</td>
 <td> Did turn up for the presentation</td>
 <td>Present but ill-prepared with no GitHub account </td>
 <td> GitHub account is presented but no other attempt has been made in pushing code files or uploading documents to the wiki</td>
