@@ -10,3 +10,7 @@
 1. [Wiki by Syed](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Syed) <br>
 2. [Wiki by Talha](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Talha) <br>
 3. [Wiki by Hassan](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassan) <br>
+# **Project's Documentation**
+* [Requirements](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#requirements)
+* [Design](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#designs)
+* [Test plans](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#test-plans)
