@@ -4,6 +4,7 @@
 * [Team Roles](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki#team)
 * [Project Brief](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#project-brief)
 * [FAQ-General](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/FAQ-:-General)
+----
 * [Marking and Submissions](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#marking-and-submission-deadlines-)
 * [Coursework Requirements](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#requirements-)
 # **Project's Documentation**
