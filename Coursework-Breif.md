@@ -640,7 +640,7 @@ documented and wireframed </td>
 <td> Did turn up for the 
 presentation
 </td>
-<td>Present but illprepared with no 
+<td>Present but ill-prepared with no 
 GitHub account </td>
 <td> GitHub account is
 presented but no 
@@ -675,38 +675,6 @@ repository with initial documentation and project files.
 Prototype was well presented. Some issues 
 (requirements) may also have been highlighted</td>
 </tr>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 </table>
 
