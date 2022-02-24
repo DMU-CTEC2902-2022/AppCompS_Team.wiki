@@ -169,7 +169,7 @@ Course 3: Cyber Security
 | SE3451 | Development Project |
 
 
-
+# **Schemes**
 
 <!DOCTYPE html>
 <html>
@@ -387,9 +387,328 @@ with mock objects.
 </tr>
 
 
+
 </table>
 
-<p>To undestand the example better, we have added borders to the table.</p>
+
+<h2>Mark Scheme for Systems Analyst / Coordinator role (70%)
+</h2>
+
+<table style="width:100%">
+  <tr>
+    <th> Clear Fail </th>
+    <th>Marginal Fail </th>
+    <th> Bare Pass</th>
+    <th> Clear Pass</th>
+    <th> Very Good</th>
+    <th> Excellent </th>
+    <th> Outstanding</th>
+  </tr>
+
+<tr>
+<th>0% - 3% </th>
+<th>4.5% </th>
+<th>6% </th>
+<th> 7.5%</th>
+<th> 9%</th>
+<th> 10.5%</th>
+<th> 15%</th>
+</tr>
+
+<tr>
+<td> The initial set of 
+issues wasn’t 
+updated at all 
+throughout the 
+project.</td>
+<td>The initial set of 
+issues wasn’t 
+updated at all 
+throughout the 
+project. </td>
+<td> The initial set of 
+issues wasn’t 
+updated at all 
+throughout the 
+project.</td>
+<td>The issue list matches 
+the state of the system 
+at the end of the project.
+Issues can generally be 
+tied back to the people 
+that dealt with them. </td>
+<td>The issue list was 
+generally maintained 
+throughout the life of 
+the project and shows 
+a reasonable amount 
+of activity from most of 
+the team members 
+throughout. </td>
+<td>The issue list was updated throughout. Issues that 
+arose during the project (e.g. bugs, new ideas etc) are 
+documented and can be mapped onto changes in the 
+code. </td>
+</tr>
+
+<tr>
+<td>No documentation 
+about the system 
+was produced by the 
+team.
+ </td>
+<td> Minimal documentation was 
+produced by the team but it 
+doesn’t match what the 
+system actually does.</td>
+<td> The core parts of the 
+code have been 
+documented in a way 
+that matches what the 
+system does.</td>
+<td>The code is 
+documented. There is 
+some high-level 
+documentation in the 
+Wiki.</td>
+<td>All the code is well 
+documented and how 
+to use the core 
+functions is described 
+in the Wiki.
+ </td>
+<td>The code is thoroughly documented. The 
+documentation is up to date. The Wiki explains what 
+the system does. The issues can be tied to the 
+documentation in key places. </td>
+</tr>
+
+<tr>
+<th> 0% - 2%</th>
+<th> 3%</th>
+<th> 5%</th>
+<th> 6.5</th>
+<th> 7.5%</th>
+<th>10% </th>
+<th> 13%</th>
+</tr>
+
+<tr>
+<td> There is no 
+documented vision 
+for the system</td>
+<td> An attempt has been made 
+to document the system 
+vision, but it is hard to 
+understand and it doesn’t 
+really match the system.
+</td>
+<td> A vision for the system 
+has been created that 
+matches some of the 
+system, but does not 
+really provide context</td>
+<td>The vision for the 
+system has been 
+defined and 
+documented in a way 
+that is understandable, 
+and which provides 
+basic context for it.
+ </td>
+<td>The vision for the 
+system is short and 
+clear. Some effort has 
+been made to provide 
+the core context of the 
+system </td>
+<td> The vision for the system is clear, and there is some 
+documentation of its context, inputs and outputs, and 
+boundaries, though parts of this are missing.
+</td>
+</tr>
+
+<tr>
+<th>0% - 3% </th>
+<th> 4.5%</th>
+<th> 6%</th>
+<th> 7.5%</th>
+<th> 9%</th>
+<th> 10.5%</th>
+<th> 15%</th>
+</tr>
+
+<tr>
+<td>There are no models 
+at all for the system.
+ </td>
+<td> One or two core classes 
+have been modelled, but 
+the models do not make 
+logical sense.</td>
+<td> One or two obvious 
+classes have been 
+modelled in a way that 
+has some logical 
+sense to it.
+</td>
+<td> All the basic classes for 
+the system’s business 
+logic have been 
+modelled in a way that 
+makes sense.</td>
+<td>Business logic 
+classes, their states 
+and interactions have 
+been modelled.
+ </td>
+<td> All classes (including 
+those in the GUI), their 
+states at different points 
+in time, and the 
+interactions between 
+them have been 
+modelled.</td>
+<td> There is a concise system 
+vision that accurately 
+sums up the purpose of 
+the system. The system’s 
+context, boundaries and 
+information inputs / 
+outputs are documented</td>
+</tr>
+
+<tr>
+<th>0% - 3% </th>
+<th>4%  </th>
+<th> 5% </th>
+<th> 6%</th>
+<th>9% </th>
+<th> 10% - 12%</th>
+</tr>
+
+<tr>
+<td>There is no evidence 
+that the user’s path 
+through the system 
+has been thought 
+about. </td>
+<td> The bare minimum path 
+through the system for the 
+most obvious function has 
+been documented</td>
+<td> Most of the main 
+functions have a 
+planned path.
+</td>
+<td>The basic “happy path” 
+through the system for 
+each function has been 
+documented.
+ </td>
+<td> All happy and 
+alternate flows have 
+been planned and 
+there are wireframe 
+interface designs for 
+some of the key 
+functions</td>
+<td>All flows (including the exception flows) have been 
+documented and wireframed </td>
+</tr>
+
+<tr>
+<th>Clear Fail </th>
+<th>Marginal Fail  </th>
+<th> Bare Pass</th>
+<th>Clear Pass </th>
+<th>Very Good </th>
+<th> Very Good</th>
+<th> Outstanding</th>
+</tr>
+
+<tr>
+<th>0% - 6% </th>
+<th> 8%</th>
+<th> 10%</th>
+<th>15% </th>
+<th> 20%</th>
+<th> 21%-30%</th>
+</tr>
+
+<tr>
+<td> Did turn up for the 
+presentation
+</td>
+<td>Present but illprepared with no 
+GitHub account </td>
+<td> GitHub account is
+presented but no 
+other attempt has 
+been made in 
+pushing code 
+files or uploading 
+documents to the 
+wiki</td>
+<td>Some contribution, with 
+either a push to the 
+repository or a basic 
+wiki explaining the 
+project. No
+demonstration of 
+prototype. </td>
+<td>There was an 
+obvious structure to 
+the wikis explaining 
+the project’s
+objective with 
+explanation of 
+individual roles, 
+attempted to push 
+to the repository. </td>
+<td> It was obvious that the team had rehearsed it and 
+helped each other work out what to show. Fully 
+comprehensive Wiki page with project objects and 
+updates, individual wiki pages highlighting roles and 
+task. Multiple pushes individuals to populate group 
+repository with initial documentation and project files.
+Prototype was well presented. Some issues 
+(requirements) may also have been highlighted</td>
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</table>
 
 </body>
 </html>
