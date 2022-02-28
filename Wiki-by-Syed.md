@@ -8,6 +8,11 @@ Due to my problem solving mindset, I like to do programming as a hobby.
 
 I'm developing a college web application. This website should display information about the college and all the courses available, and allow users to select one of those courses. When the user selects a course, the website should display the information about the course and the modules contained within the course. From here a user should be able to click on a link that takes them to another page that displays details about each module (Module code, Module title, Module description and Module contents), and staff member associated with the module. Also, I would like to allow the user to register on one of the available courses by inserting their details. Finally, I’d like to be able to place multiple adverts on each page.
 
+# **Project's Roadmap**:
+
+Working on
+<br>
+
 # Contributions and Responsibilities
 
 - [ ] Development of website (Inspired by the [examples](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#examples)). <br>
