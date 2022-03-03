@@ -46,6 +46,9 @@ team’s repository, which will be created once the groups are finalised.
 | Contact details: | Usama.mannai@dmu.ac.uk |
 
 
+
+<a href="#top"> <i> Back to top of page </i> </a>
+
 # **The Roles:**
 There are two roles you can take for the project. You will be marked individually on your 
 submissions (i.e. the code/documentation you push into your group’s GitHub repository).
@@ -72,6 +75,7 @@ follow designs (created by Systems Analyst / Coordinators) and adhere to OO prin
 and easy to maintain, robust, handle errors properly and be easy to deploy. Various tests 
 should be carried out on all written methods or functions in the code
 
+<a href="#top"> <i> Back to top of page </i> </a>
 
 # **Key Dates**:
 1. ## **GitHub Group Repository Setup** - Week 19 Lab Sessions
@@ -103,7 +107,7 @@ Also note – we’ll take a look at everything pushed after that date, to see i
 pushing last-minute fixes to your repositories which could affect your marks for management
 (see mark scheme)
 
-
+<a href="#top"> <i> Back to top of page </i> </a>
 
 # **Project brief**
 Information and Technology College 
@@ -168,6 +172,7 @@ multiple adverts on each page.
 | IMAT3611 | Computer Ethics and Privacy |
 | SE3451 | Development Project |
 
+<a href="#top"> <i> Back to top of page </i> </a>
 
 # **Schemes**
 
@@ -308,6 +313,8 @@ multiple adverts on each page.
 
 </table>
 
+
+<a href="#top"> <i> Back to top of page </i> </a>
 
 <h2>Mark Scheme for Systems Analyst / Coordinator role (70%)
 </h2>
