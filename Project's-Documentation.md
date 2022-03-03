@@ -1,6 +1,6 @@
 # **Requirements**
 
-# **Designs**
+# **Diagram**
 UI diagram <br>
 UML diagram <br>
 Use case diagram <br>
