@@ -12,6 +12,8 @@ To get a better understanding of actors, roles, actions, classes in our system.<
 
 3. Use case diagram : <br>
 Elaborates high-level functions and scope of a system <br>
+![Screenshot (9)](https://user-images.githubusercontent.com/96626987/157364630-211a9c0c-6ec6-453a-a69f-71e23aec701b.png)
+
 
 4. Sequence diagram : <br>
 Defines the overall interaction in the system <br>
