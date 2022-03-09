@@ -7,7 +7,7 @@
 * [Talha Memon](https://github.com/Talhamemon25) [ᵂᶦᵏᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Talha) || Systems Analyst / Coordinator role[ᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#-systems-analyst--coordinator-role)<br>
 P2629099
 
-* [Hassan Muhammad](https://github.com/Hassaan2612) [ᵂᶦᵏᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassan) || Systems Analyst / Coordinator role[ᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#-systems-analyst--coordinator-role)<br>
+* [Hassaan Muhammad](https://github.com/Hassaan2612) [ᵂᶦᵏᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassaan) || Systems Analyst / Coordinator role[ᶦ](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Coursework-Brief#-systems-analyst--coordinator-role)<br>
 P2645492 
 
 <a href="#top">Back to top of page</a>
