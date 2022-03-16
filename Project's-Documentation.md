@@ -25,6 +25,9 @@ Similar to flow diagram it helps the [developer ](https://github.com/No3Mc)to un
 
 7. Work Breakdown Structure <br>
 
+8. ER Diagram.
+
+![Screenshot (11)](https://user-images.githubusercontent.com/96626987/158641844-5cd0195a-2126-4050-853d-1d5a34b05d9b.png)
 
 
 # **Test plans**
