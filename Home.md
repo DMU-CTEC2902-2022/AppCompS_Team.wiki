@@ -9,7 +9,11 @@ Systems Analyst / Coordinator role
 
 [@Talha](https://github.com/Talhamemon25), [@Hassaan](https://github.com/Hassaan2612)
 
-[Talha](https://github.com/Talhamemon25) and [Hassaan](https://github.com/Hassaan2612) will be analysing, modelling, designing the system and assign new issues to [Syed](https://github.com/No3Mc). They will be planning requirements, appropirate designs and documentation. They both will design new IT solutions, modify, enhance or adapt existing systems and integrate new features or improvements in order to improve system efficiency and productivity.
+* Analysing, modelling and designing of the system, assigning tasks to the developer and looking after documentation.
+* Planning website requirement, UI and UX design.
+* Modify IT solution, modify, enhance or adapt existing system. 
+* Integrating new features or improvements in order to improve system efficiency and productivity.
+* Improve and optimise user experience and program.
 
 Developer role [@No3Mc/Syed](https://github.com/No3Mc)
 
