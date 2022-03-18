@@ -9,6 +9,9 @@ To explain the visual structure of our MVP Project. <br>
 
 2. UML diagram : <br>
 To get a better understanding of actors, roles, actions, classes in our system.<br>
+**Draft**
+
+![image](https://user-images.githubusercontent.com/96621035/159036136-1373232d-c37c-4956-b855-db261e5fbd53.png)
 
 3. Use case diagram : <br>
 Elaborates high-level functions and scope of a system <br>
