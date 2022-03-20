@@ -6,11 +6,12 @@ Due to my problem solving mindset, I like to do programming as a hobby.
 
 # Task
 
-I'm developing a college web application. This website should display information about the college and all the courses available, and allow users to select one of those courses. When the user selects a course, the website should display the information about the course and the modules contained within the course. From here a user should be able to click on a link that takes them to another page that displays details about each module (Module code, Module title, Module description and Module contents), and staff member associated with the module. Also, I would like to allow the user to register on one of the available courses by inserting their details. Finally, I’d like to be able to place multiple adverts on each page.
+I'm working on a web application for a college. This website should provide information about the college as well as all of the offered courses, with the option for users to choose one of them. When a user chooses a course, the website should display information about the course as well as the modules inside it. A user should be able to click on a link from here that will lead them to another page containing information about each module (Module code, Module title, Module description, and Module contents), as well as the staff member that is affiliated with the module. I'd also like to give the user the option of registering for one of the offered courses by entering their information. Finally, on each page, I'd like to be able to post various advertisements.
 
 # **Project's Roadmap**:
+[![Developer's Timeline](https://user-images.githubusercontent.com/41834061/159147244-e31f012e-3857-4656-8e93-e96795086d54.png)](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/blob/main/Documentation/Developer's%20Timeline.pdf)
 
-Working on
+
 <br>
 
 # Contributions and Responsibilities
