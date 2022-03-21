@@ -1,5 +1,5 @@
-<img src="https://user-images.githubusercontent.com/41834061/155387397-d0885626-fcc1-454a-9c68-9d9f69c35227.jpg" width="300" height="300"> <br>
 # Welcome to the **AppCompS_Team's** Wiki! <br>
+![Screenshot (56)](https://user-images.githubusercontent.com/96626987/159304469-ab4dc213-6c6a-44d3-9e27-6e1cd36c0f77.png)
 
 # Overview:
 
