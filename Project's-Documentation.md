@@ -12,8 +12,8 @@ To get a better understanding of actors, roles, actions, classes in our system.<
 
 
 
-![image](https://user-images.githubusercontent.com/96621035/159036136-1373232d-c37c-4956-b855-db261e5fbd53.png)
-**UML**
+<!--- ![image](https://user-images.githubusercontent.com/96621035/159036136-1373232d-c37c-4956-b855-db261e5fbd53.png)--->
+
 ![Untitled](https://user-images.githubusercontent.com/96621035/159404201-a4864478-cf39-473f-83cf-ee1a76c7077d.png)
 
 3. Use case diagram : <br>
