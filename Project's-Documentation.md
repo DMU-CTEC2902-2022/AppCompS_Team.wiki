@@ -20,6 +20,7 @@ Elaborates high-level functions and scope of a system <br>
 
 4. Sequence diagram : <br>
 Defines the overall interaction in the system <br>
+![Screenshot (14)](https://user-images.githubusercontent.com/96626987/159403151-eb50209f-5eff-4f2d-b348-1621b7d691f3.png)
 
 5. Activity Diagram : <br>
 Similar to flow diagram it helps the [developer ](https://github.com/No3Mc)to understand the procedural flow in the system<br>
