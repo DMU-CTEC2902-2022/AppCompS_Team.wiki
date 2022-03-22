@@ -9,11 +9,11 @@ To explain the visual structure of our MVP Project. <br>
 
 2. UML diagram : <br>
 To get a better understanding of actors, roles, actions, classes in our system.<br>
-**Draft**
+
 
 
 ![image](https://user-images.githubusercontent.com/96621035/159036136-1373232d-c37c-4956-b855-db261e5fbd53.png)
-**UML Draft**
+**UML**
 ![Untitled](https://user-images.githubusercontent.com/96621035/159404201-a4864478-cf39-473f-83cf-ee1a76c7077d.png)
 
 3. Use case diagram : <br>
@@ -27,6 +27,8 @@ Defines the overall interaction in the system <br>
 
 5. Activity Diagram : <br>
 Similar to flow diagram it helps the [developer ](https://github.com/No3Mc)to understand the procedural flow in the system<br>
+![Screenshot (16)](https://user-images.githubusercontent.com/96626987/159519064-129e8fba-bebb-4e01-876f-962f39c418a9.png)
+
 
 6. Project's Timeline <br>
 
