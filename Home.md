@@ -10,7 +10,7 @@ Systems Analyst / Coordinator role
 [@Talha](https://github.com/Talhamemon25), [@Hassaan](https://github.com/Hassaan2612)
 
 * Analysing, modelling and designing of the system, assigning tasks to the developer and looking after documentation.
-* Planning website requirement, UI and UX design.
+* Designing website requirements, UI and UX design.
 * Modify IT solution, modify, enhance or adapt existing system. 
 * Integrating new features or improvements in order to improve system efficiency and productivity.
 * Improve and optimise user experience and program.
