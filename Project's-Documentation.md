@@ -7,6 +7,14 @@
 1. UI diagram : <br>
 To explain the visual structure of our MVP Project. <br>
 
+![1](https://user-images.githubusercontent.com/96621035/159575987-0d9b1592-3a7d-4c4a-986b-4f51bf2fe2fe.png) <br>
+![2](https://user-images.githubusercontent.com/96621035/159575985-c16377e4-902a-4e60-a012-20bf48fc5ef8.png) <br>
+
+
+
+
+
+
 2. UML diagram : <br>
 To get a better understanding of actors, roles, actions, classes in our system.<br>
 
