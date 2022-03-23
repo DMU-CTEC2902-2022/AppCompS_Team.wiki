@@ -59,6 +59,8 @@ Similar to flow diagram it helps the [developer ](https://github.com/No3Mc)to un
 
 6. Project's Timeline <br>
 
+![Screenshot (61)](https://user-images.githubusercontent.com/96626987/159617100-705dba16-371c-4e36-ac89-37705955435f.png)
+
 7. Work Breakdown Structure <br>
 ![Screenshot (18)](https://user-images.githubusercontent.com/96626987/159523392-76293dfa-3416-4374-8d54-c78afae41a1f.png) <br>
 
