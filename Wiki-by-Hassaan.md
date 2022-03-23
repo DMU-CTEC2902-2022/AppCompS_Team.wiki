@@ -8,7 +8,8 @@ Why I choose to work as A System Analyst?(Coordinator):
 Working as a system analyst/Coordinator, my role is to design the website using the UI, UML, Use-Case and sequence diagrams. Moreover, I will link the development to the plan and other documentation. I will plan and design a website/web application to be built for my college, 'The Information and Technology College'. I will be This website will display information about the college and all the courses available, and will allow users to select one of those courses. When the user selects a course, the website will display the information about the course and the modules contained within the course. Also, users would be able to register on one of the available courses by inserting their details. Finally, I’d like to be able to place multiple adverts on each page.
 
 # **Project Roadmap:**
-On it.
+![timeline](https://user-images.githubusercontent.com/96621035/159694034-f0b3456a-c049-4b9c-a444-1d7e2dc2e1e7.png)
+
 
 # **Contribution and Responsibilities:**
 * Website development planning.
