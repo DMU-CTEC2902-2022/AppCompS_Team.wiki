@@ -52,7 +52,7 @@ team’s repository, which will be created once the groups are finalised.
 # **The Roles:**
 There are two roles you can take for the project. You will be marked individually on your 
 submissions (i.e. the code/documentation you push into your group’s GitHub repository).
-## • Systems Analyst / Coordinator role
+## • Systems Analyst / Coordinator role | [Talha](https://github.com/Talhamemon25), [Hassan](https://github.com/Hassaan2612)
 This role is a mixture of Information Systems Analyst and Project Manager. They will be 
 responsible both for analysing, modelling, designing the system and assign new issues to a 
 developer. They will be in charge of keeping the project information in GitHub neat and tidy. 
@@ -63,7 +63,7 @@ documentation. While this role won’t require much code to be written, the code
 developer is expected to be analysed and understood by those taking up the role (i.e. 
 Systems analyst/coordinator). The systems analyst/coordinator will need to link 
 development to the plan and other documentation.
-## • Developer role
+## • Developer role | [Syed](https://github.com/No3Mc)
 Developers should take ownership of resolving one or more issues (requirements or ideas 
 which can be considered as tasks to be done) for the project, in order to make their 
 contribution to the project clear. Developers should also help their fellow developers improve 
