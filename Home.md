@@ -27,18 +27,17 @@ Developer role [@No3Mc/Syed](https://github.com/No3Mc)
     <summary>&#128187 <b>REQUIREMENTS</b></summary><br/>
 REQUIREMENTS
 
-- [ ] .
-- [ ] .
-- [ ] .
+-Here, shows the [diagrams](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#requirements) required for skeleton of the website.
 
+-[Test Planes](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#test-plans)
 
  </details>
  
 
 
 
-ETC (Link for Examples) <br/>
-([Link](https://www.buckscollegegroup.ac.uk/computing-and-it)) <br/>
-([Link](https://cwa.ac.uk/courses)) <br/>
-([Link](https://leicestercollege.ac.uk/courses/subjects/computing/)) <br/>
-([Link](https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas)) <br/>
+ETC (Links showing Website examples.) <br/>
+-Example of Bucks College Group([Link](https://www.buckscollegegroup.ac.uk/computing-and-it)) <br/>
+-Example of CWA Courses([Link](https://cwa.ac.uk/courses)) <br/>
+-Example of Leicester College Group ([Link](https://leicestercollege.ac.uk/courses/subjects/computing/)) <br/>
+-Example of Nottingham college ([Link](https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas)) <br/>
