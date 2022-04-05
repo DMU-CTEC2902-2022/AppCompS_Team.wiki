@@ -11,7 +11,7 @@ ___
 * [Test plans](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#test-plans)
 * [Requirements](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Project's-Documentation#requirements)
 * [Project Overview](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki#overview)
-* [Issues Faced during Project] ()
+* [Issues Faced during Project](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Issues-or-Errors)
 # **Individual Wiki**
 1. [Wiki by Syed](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Syed) <br>
 2. [Wiki by Talha](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Talha) <br>
