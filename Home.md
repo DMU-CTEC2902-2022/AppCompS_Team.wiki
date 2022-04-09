@@ -15,11 +15,7 @@ Systems Analyst / Coordinator role
 * Integrating new features or improvements in order to improve system efficiency and productivity.
 * Improve and optimise user experience and program.
 
-Developer role [@No3Mc/Syed](https://github.com/No3Mc)
-
-- 👨‍🦯 Resolves issues and implements the proposed ideas. 
-- 📕 Debugs and executes to OO principles (e.g. encapsulation, inheritance and perhaps polymorphism) 
-- 📝 Focuses on clean code and should maintain and handle errors properly to be deployed 
+Developer role 
 </details>
 
 
