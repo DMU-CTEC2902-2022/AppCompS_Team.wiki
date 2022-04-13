@@ -14,4 +14,4 @@ ___
 * [Issues Faced during Project](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Issues-or-Errors)
 # **Individual Wiki**
 1. [Wiki by Talha](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Talha) <br>
-2. [Wiki by Hassan](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassaan) <br>
+2. [Wiki by Hassaan](https://github.com/DMU-CTEC2902-2022/AppCompS_Team/wiki/Wiki-by-Hassaan) <br>
