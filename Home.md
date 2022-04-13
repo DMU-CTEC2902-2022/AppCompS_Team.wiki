@@ -29,10 +29,9 @@ REQUIREMENTS
 
  </details>
  
+<br/>
+<h2>ETC (Links showing Website examples.)</h2><br/>
 
-
-
-ETC (Links showing Website examples.) <br/>
 -Example of Bucks College Group([Link](https://www.buckscollegegroup.ac.uk/computing-and-it)) <br/>
 -Example of CWA Courses([Link](https://cwa.ac.uk/courses)) <br/>
 -Example of Leicester College Group ([Link](https://leicestercollege.ac.uk/courses/subjects/computing/)) <br/>
