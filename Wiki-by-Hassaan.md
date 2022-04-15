@@ -1,8 +1,8 @@
 **Hi, I'm Hassaan Muhammad**
 
-# **FAQ: General**
+# **Frequently asked Question**
 Why I choose to work as A System Analyst (Coordinator)?:     
-  I'm good at analysing, designing system diagrams (Use-case, UML diagrams), modelling and documentation.
+  I'm good at analysing, designing system diagrams (Use-case, UML diagrams), modelling and documentation and providing some Testing plans.
 
 # **Task**
 Working as a system analyst/Coordinator, my role is to design the website using the UI, UML, Use-Case and sequence diagrams. Moreover, I will link the development to the plan and other documentation. I will plan and design a website/web application to be built for my college, 'The Information and Technology College'. I will be This website will display information about the college and all the courses available, and will allow users to select one of those courses. When the user selects a course, the website will display the information about the course and the modules contained within the course. Also, users would be able to register on one of the available courses by inserting their details. Finally, I’d like to be able to place multiple adverts on each page.
