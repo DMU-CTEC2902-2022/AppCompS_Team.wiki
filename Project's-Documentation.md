@@ -33,7 +33,7 @@ To get a better understanding of actors, roles, actions, classes in our system.<
 
 ![Untitled](https://user-images.githubusercontent.com/96621035/159404201-a4864478-cf39-473f-83cf-ee1a76c7077d.png)
 
-3. Use case diagram : <br>
+3. Use case diagram (By Talha): <br>
 
 Elaborates high-level functions and scope of a system <br>
 
@@ -44,28 +44,29 @@ Updated (done by Hassaan)<br>
 ![image](https://user-images.githubusercontent.com/96621035/159600990-3ec01bce-4ef1-4856-a7db-b6faeb5b6d0a.png)
 
 
-4. Sequence diagram : <br>
+4. Sequence diagram (By Talha) : <br>
 
 Defines the overall interaction in the system <br>
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/96626987/159403151-eb50209f-5eff-4f2d-b348-1621b7d691f3.png) <br>
 
-5. Activity Diagram : <br>
+5. Activity Diagram (By Talha): <br>
 
 Similar to flow diagram it helps the [developer ](https://github.com/No3Mc)to understand the procedural flow in the system<br>
 
 ![Screenshot (16)](https://user-images.githubusercontent.com/96626987/159519064-129e8fba-bebb-4e01-876f-962f39c418a9.png)
 
 
-6. Project's Timeline <br>
+6. Project's Timeline (By Talha)<br>
+![Screenshot (75)](https://user-images.githubusercontent.com/96626987/163516095-c3a69261-e87e-4442-8c5e-e48f2c66e9f5.png)
 
-![Screenshot (61)](https://user-images.githubusercontent.com/96626987/159617100-705dba16-371c-4e36-ac89-37705955435f.png)
 
-7. Work Breakdown Structure <br>
+
+7. Work Breakdown Structure (By Talha) <br>
 ![Screenshot (18)](https://user-images.githubusercontent.com/96626987/159523392-76293dfa-3416-4374-8d54-c78afae41a1f.png) <br>
 
 
-8. ER Diagram.
+8. ER Diagram (By Talha).
 
 ![Screenshot (11)](https://user-images.githubusercontent.com/96626987/158641844-5cd0195a-2126-4050-853d-1d5a34b05d9b.png) <br>
 
