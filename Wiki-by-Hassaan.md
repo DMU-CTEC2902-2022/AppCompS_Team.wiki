@@ -10,6 +10,9 @@ Working as a system analyst/Coordinator, my role is to design the website using 
 # **Project Roadmap:**
 ![timeline](https://user-images.githubusercontent.com/96621035/159694034-f0b3456a-c049-4b9c-a444-1d7e2dc2e1e7.png)
 
+**Update Project Road map:**
+
+![time line](https://user-images.githubusercontent.com/96621035/163518710-987f7400-7edd-426c-951e-0053506219e5.png)
 
 # **Contribution and Responsibilities:**
 * Website development planning.
