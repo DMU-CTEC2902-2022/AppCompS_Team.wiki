@@ -17,7 +17,7 @@ To explain the visual structure of our MVP Project. <br>
 **Register page (Made by Hassaan)**
 ![2](https://user-images.githubusercontent.com/96621035/159575985-c16377e4-902a-4e60-a012-20bf48fc5ef8.png) <br>
 
-**Functional behaviour behind registration**<br>
+**Functional behaviour behind registration (Made by Hassaan)**<br>
 
 ![image](https://user-images.githubusercontent.com/96621035/159582541-914f7833-7666-47cb-b6dd-fd4f6b96c80c.png)
 
