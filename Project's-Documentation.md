@@ -23,7 +23,7 @@ To explain the visual structure of our MVP Project. <br>
 
 
 
-2. UML diagram : <br>
+2. UML diagram (Made by Hassaan): <br>
 
 To get a better understanding of actors, roles, actions, classes in our system.<br>
 
